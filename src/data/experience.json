@@ -6,22 +6,25 @@
       "en": "Full Stack Developer - Jaestic SL"
     },
     "description": {
-      "es": "Desarrollo full stack de aplicaciones web con Next.js, trabajando tanto en frontend como en backend. Implementación de autenticación y gestión de datos utilizando Supabase. Creación de componentes reutilizables y optimización del rendimiento de la aplicación. Colaboración en decisiones técnicas relacionadas con la arquitectura y el stack tecnológico.",
-      "en": "Full stack development of web applications with Next.js, working on both frontend and backend. Authentication implementation and data management using Supabase. Creation of reusable components and application performance optimisation. Collaboration in technical decisions related to architecture and the technology stack."
+      "es": "Desarrollo y mantenimiento de aplicaciones web full stack con React, Vue.js y Laravel sobre MySQL: flujos de negocio, calendarios, gestión documental y control de acceso por roles (RBAC). Diseño de APIs RESTful con autenticación JWT y OAuth 2.0 e integración de servicios externos. Administración de servidores de producción con Linux, Nginx y Plesk, y mantenimiento de tiendas WordPress/WooCommerce.",
+      "en": "Development and maintenance of full stack web applications with React, Vue.js and Laravel on MySQL: business workflows, calendars, document management and role-based access control (RBAC). Design of RESTful APIs with JWT and OAuth 2.0 authentication and external service integrations. Administration of production servers with Linux, Nginx and Plesk, and maintenance of WordPress/WooCommerce stores."
     },
     "years": {
       "es": "octubre 2025 - actualidad",
       "en": "October 2025 - present"
     },
     "technologies": [
-      "Laravel",
+      "React",
       "Vue.js",
-      "Wordpress",
-      "Plesk",
+      "Laravel",
+      "PHP",
       "TypeScript",
       "JavaScript",
-      "HTML",
-      "CSS",
+      "MySQL",
+      "Linux",
+      "Nginx",
+      "Plesk",
+      "WordPress",
       "Git",
       "GitHub"
     ],
@@ -34,21 +37,21 @@
       "en": "Full Stack Developer - Performance Labs SL"
     },
     "description": {
-      "es": "Desarrollo full stack de aplicaciones web con Next.js, trabajando tanto en frontend como en backend. Implementación de autenticación y gestión de datos utilizando Supabase. Creación de componentes reutilizables y optimización del rendimiento de la aplicación. Colaboración en decisiones técnicas relacionadas con la arquitectura y el stack tecnológico.",
-      "en": "Full stack development of web applications with Next.js, working on both frontend and backend. Authentication implementation and data management using Supabase. Creation of reusable components and application performance optimisation. Collaboration in technical decisions related to architecture and the technology stack."
+      "es": "Desarrollo de funcionalidades para una plataforma SaaS basada en IA que automatiza la creación y gestión de contenido para redes sociales. Módulos reutilizables y responsive con React, Next.js, TypeScript y Tailwind CSS. Lógica de servidor con Next.js e integración de Supabase/PostgreSQL para autenticación y datos. Tests automatizados con Vitest.",
+      "en": "Feature development for an AI-powered SaaS platform that automates social media content creation and management. Reusable, responsive modules with React, Next.js, TypeScript and Tailwind CSS. Server-side logic with Next.js and Supabase/PostgreSQL integration for authentication and data. Automated tests with Vitest."
     },
     "years": {
       "es": "julio 2025 - septiembre 2025",
       "en": "July 2025 - September 2025"
     },
     "technologies": [
+      "React",
       "Next.js",
-      "Vitest",
-      "Supabase",
       "TypeScript",
-      "JavaScript",
-      "HTML",
-      "CSS",
+      "TailwindCSS",
+      "Supabase",
+      "PostgreSQL",
+      "Vitest",
       "Git",
       "GitHub"
     ],
@@ -61,12 +64,12 @@
       "en": "Frontend Developer - Goil Security SL"
     },
     "description": {
-      "es": "Tuve la oportunidad de realizar una beca como desarrollador web, centrado específicamente en el desarrollo front-end, en Goil. Fue una experiencia muy enriquecedora formar parte de un equipo tan talentoso y solidario. Durante mi tiempo allí, pude mejorar significativamente mis habilidades y aprender de profesionales altamente capacitados. Trabajar junto a ellos fue una oportunidad fantástica, y me sentí motivado cada día por contribuir, aprender y crecer. Aprendí muchísimo gracias al proceso, al apoyo de los seniors y a todos los programadores que me acompañaron en el camino.",
-      "en": "I had the opportunity to complete an internship as a web developer with a specific focus on frontend development at Goil. It was a very enriching experience to be part of such a talented and supportive team. During my time there, I was able to significantly improve my skills and learn from highly skilled professionals. Working alongside them was a fantastic opportunity, and I felt motivated every day to contribute, learn, and grow. I learned a great deal thanks to the process, the support of senior developers, and all the programmers who were with me along the way."
+      "es": "Prácticas como desarrollador frontend en una plataforma SaaS de back-office con React, TypeScript y Tailwind CSS. Integración de APIs RESTful en formularios, tablas, filtros y flujos específicos por cliente. Creación de componentes reutilizables, corrección de errores e interfaces según roles y permisos, en un equipo Agile con Jira.",
+      "en": "Frontend development internship on a SaaS back-office platform with React, TypeScript and Tailwind CSS. Integrated RESTful APIs into forms, tables, filters and client-specific workflows. Built reusable components, fixed defects and implemented role- and permission-aware interfaces in an Agile team using Jira."
     },
     "years": {
-      "es": "agosto 2024 - junio 2025",
-      "en": "August 2024 - June 2025"
+      "es": "julio 2024 - junio 2025",
+      "en": "July 2024 - June 2025"
     },
     "technologies": [
       "React",

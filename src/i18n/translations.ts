@@ -38,7 +38,7 @@ export const ui: Record<Language, UIStrings> = {
   en: {
     documentTitle: "Luar Jaén - Portfolio",
     profile: {
-      role: "Junior Full Stack Developer",
+      role: "Full Stack Developer",
       tagline:
         "I build complete, robust, and scalable web applications, both on the frontend and backend.",
     },
@@ -46,9 +46,9 @@ export const ui: Record<Language, UIStrings> = {
       title: "About Me",
       skillsTitle: "Technologies",
       paragraphs: [
-        "Hi! I'm Luar, a 19-year-old who just completed a Higher Degree in Web Application Development. I currently work in full stack development, with over a year of specialised experience in frontend — particularly with technologies like React. I'm taking my first professional steps, eager to keep learning, growing, and improving every day.",
-        "My goal is clear: to become a solid senior developer with broad knowledge, capable of contributing quality, ideas, and solutions to every project I work on. I consider myself an agile programmer, curious, and quick to learn and adapt. I enjoy digging into how things work under the hood and always look for ways to do my job better.",
-        "I also hold a driving licence and have my own vehicle, giving me full availability to commute if needed. I speak Spanish and Catalan as native languages, and I have an intermediate level of English that I continue to strengthen every day.",
+        "Hi! I'm Luar, a Full Stack Developer with 2+ years of experience building SaaS applications and back-office systems. I build frontends with React and TypeScript, and RESTful APIs with Java and Spring Boot on PostgreSQL using a layered architecture.",
+        "I also take those applications to production: I deploy and maintain them with Docker, Nginx and CI/CD pipelines (GitHub Actions) on Linux servers and VPS. I have worked on an AI-powered SaaS platform and use AI-assisted development tools daily.",
+        "I speak Spanish and Catalan natively and English at B2 level. I also hold a driving licence and have my own vehicle, so I'm fully available to commute.",
       ],
     },
     experience: {
@@ -77,7 +77,7 @@ export const ui: Record<Language, UIStrings> = {
   es: {
     documentTitle: "Luar Jaén - Portfolio",
     profile: {
-      role: "Desarrollador Full Stack Junior",
+      role: "Desarrollador Full Stack",
       tagline:
         "Desarrollo aplicaciones web completas, robustas y escalables, tanto en frontend como en backend.",
     },
@@ -85,9 +85,9 @@ export const ui: Record<Language, UIStrings> = {
       title: "Sobre Mí",
       skillsTitle: "Tecnologías",
       paragraphs: [
-        "¡Hola! Soy Luar, un chico de 19 años que acaba de finalizar el ciclo de Técnico Superior en Desarrollo de Aplicaciones Web. Actualmente me dedico al desarrollo full stack, aunque cuento con más de un año de experiencia especializada en frontend, especialmente con tecnologías como React. Estoy dando mis primeros pasos como profesional, con muchas ganas de seguir aprendiendo, creciendo y mejorando cada día.",
-        "Mi objetivo es claro: convertirme en un desarrollador senior sólido y con amplios conocimientos, capaz de aportar calidad, ideas y soluciones en cada proyecto en el que trabaje. Me considero una persona ágil programando, curiosa y con facilidad para aprender y adaptarse. Me gusta investigar, entender cómo funcionan las cosas por dentro y siempre busco formas de hacer mejor mi trabajo.",
-        "Además, dispongo de carné de conducir y vehículo propio, lo que me da total disponibilidad para desplazarme si es necesario. Hablo español y catalán como lenguas nativas, y tengo un nivel intermedio de inglés, que sigo reforzando día a día.",
+        "¡Hola! Soy Luar, desarrollador Full Stack con más de 2 años de experiencia creando aplicaciones SaaS y sistemas de back-office. Desarrollo frontends con React y TypeScript, y APIs RESTful con Java y Spring Boot sobre PostgreSQL siguiendo una arquitectura por capas.",
+        "También llevo esas aplicaciones a producción: las despliego y mantengo con Docker, Nginx y pipelines de CI/CD (GitHub Actions) en servidores Linux y VPS. He trabajado en una plataforma SaaS basada en IA y utilizo a diario herramientas de desarrollo asistido por IA.",
+        "Hablo español y catalán como lenguas nativas e inglés con un nivel B2. Además, dispongo de carné de conducir y vehículo propio, por lo que tengo total disponibilidad para desplazarme.",
       ],
     },
     experience: {
@@ -102,7 +102,7 @@ export const ui: Record<Language, UIStrings> = {
       featured: "Proyecto destacado",
     },
     footer: {
-      text: "Designed by Luar. Built with React and Tailwind CSS.",
+      text: "Diseñado por Luar. Hecho con React y Tailwind CSS.",
     },
     cv: {
       label: "Descargar CV",

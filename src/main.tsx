@@ -1,4 +1,6 @@
 import { StrictMode } from "react";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import ReactDOM from "react-dom/client";
 import App from "./App";
 import { LanguageProvider } from "./i18n/LanguageProvider";
@@ -11,5 +13,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <LanguageProvider>
       <App />
     </LanguageProvider>
+    <Analytics />
+    <SpeedInsights />
   </StrictMode>,
 );

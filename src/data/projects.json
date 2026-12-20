@@ -6,8 +6,8 @@
       "en": "Waffled"
     },
     "description": {
-      "es": "Waffled es una plataforma SaaS de gestion para restaurantes que estoy desarrollando junto con un amigo. El proyecto combina una carta digital para clientes, pedidos por QR de mesa, reservas, fidelizacion, pagos online y un panel de administracion para que cada restaurante pueda gestionar productos, menus, mesas, promociones y pedidos en tiempo real.",
-      "en": "Waffled is a SaaS management platform for restaurants that I'm developing together with a friend. The project combines a digital menu for customers, QR table ordering, reservations, loyalty programmes, online payments, and an admin dashboard so each restaurant can manage products, menus, tables, promotions, and orders in real time."
+      "es": "Waffled es una plataforma SaaS de gestión para restaurantes que desarrollo junto con un amigo: carta digital, pedidos por QR de mesa, reservas, fidelización, pagos online y panel de administración en tiempo real. API RESTful en Spring Boot con arquitectura por capas sobre PostgreSQL, frontend en React y despliegues automatizados en VPS con Docker, Nginx y GitHub Actions.",
+      "en": "Waffled is a restaurant management SaaS that I'm building with a friend: digital menu, QR table ordering, reservations, loyalty programmes, online payments and a real-time admin dashboard. Layered Spring Boot REST API on PostgreSQL, React frontend, and automated VPS deployments with Docker, Nginx and GitHub Actions."
     },
     "image": "waffled.svg",
     "link": "https://waffled.es/",
@@ -18,7 +18,9 @@
       "Spring Boot",
       "Java",
       "PostgreSQL",
-      "Docker"
+      "Docker",
+      "Nginx",
+      "GitHub Actions"
     ]
   },
   {

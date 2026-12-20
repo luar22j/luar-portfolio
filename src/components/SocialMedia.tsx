@@ -13,7 +13,7 @@ const SocialLink = ({ label, href, viewbox, path }: SocialLinkData) => (
     className="block social-media-icon"
     href={href}
     target="_blank"
-    rel="noreferrer noopener"
+    rel="noopener noreferrer"
     aria-label={label}
     title={label}
   >
@@ -47,7 +47,7 @@ const SocialMedia = () => {
             aria-label={t.cv.label}
             title={t.cv.label}
             target="_blank"
-            rel="noreferrer noopener"
+            rel="noopener noreferrer"
           >
             <img
               src="/cv.svg"

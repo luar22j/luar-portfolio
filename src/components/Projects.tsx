@@ -33,7 +33,7 @@ const Projects = () => {
                 <a
                   href={link}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className={`bg-section flex justify-start gap-5 transition-all rounded-lg group hover:shadow-sm bg-purple-900/25 hover:bg-purple-900/45 w-full h-full ${
                     isFeatured ? "p-7 md:p-8" : "p-7"
                   }`}
